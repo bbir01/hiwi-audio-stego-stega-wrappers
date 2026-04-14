@@ -22,4 +22,3 @@
 - `./run-taf.sh io/dataset/ihmmsec24audio`
 - `./run-sat.sh io/dataset/ihmmsec24audio --config io/SAT_protocols/07_steganography.yaml`
 - `./run-sat.sh io/_output-taf --config io/SAT_protocols/07_steganography_nodiff.yaml`
-steganography docker infrastructure in the audio domain with wrappers for 'The-A-Files' (TAF, https://github.com/pawel-kaczmarek/The-A-Files) to create stego embeddings from covers, and 'small-audio-toolkit' (SAT, https://github.com/Maxnor899/small-audio-toolkit) to analyse generated stego samles
