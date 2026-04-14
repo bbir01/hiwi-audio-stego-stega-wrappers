@@ -1,0 +1,17 @@
+method/format,aiff recoverable,aiff recoverable2,aiff total,au recoverable,au recoverable2,au total,flac recoverable,flac recoverable2,flac total,mp3 recoverable,mp3 recoverable2,mp3 total,ogg recoverable,ogg recoverable2,ogg total,wav recoverable,wav recoverable2,wav total,sum,sum2,sum total
+BlindSvdMethod,17,17,18,17,17,18,17,17,18,17,15,18,0,0,18,17,17,18,85,83,108
+ImprovedPhaseCodingMethod,11,11,18,15,15,18,11,10,18,17,0,18,0,0,18,12,12,18,66,48,108
+PhaseCodingMethod,17,13,18,17,15,18,17,13,18,17,0,18,0,0,18,17,13,18,85,54,108
+DsssMethod,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,108
+LsbMethod,18,0,18,18,0,18,18,0,18,18,0,18,0,0,18,18,0,18,90,0,108
+EchoMethod,17,17,18,16,16,18,17,16,18,16,15,18,0,0,18,16,16,18,82,80,108
+DwtLsbMethod,18,18,18,18,18,18,18,17,18,18,18,18,0,0,18,18,18,18,90,89,108
+FsvcMethod,18,18,18,18,18,18,18,18,18,18,18,18,0,0,18,18,18,18,90,90,108
+DctB1Method,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,108
+DctDeltaLsbMethod,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,18,0,0,108
+PatchworkMultilayerMethod,18,16,18,18,17,18,18,16,18,18,17,18,0,0,18,18,17,18,90,83,108
+NormSpaceMethod,18,16,18,18,18,18,18,16,18,18,3,18,0,0,18,18,17,18,90,70,108
+PrimeFactorInterpolatedMethod,0,0,18,0,0,18,1,0,18,1,0,18,0,0,18,0,0,18,2,0,108
+LwtMethod,12,0,18,13,0,18,11,0,18,13,0,18,0,0,18,11,0,18,60,0,108
+ForegroundBackgroundSegmentationMethod,18,0,18,17,0,18,18,0,18,17,0,18,0,0,18,17,0,18,87,0,108
+sum,182,126,270,185,134,270,182,123,270,188,86,270,0,0,270,180,128,270,917,597,1620
