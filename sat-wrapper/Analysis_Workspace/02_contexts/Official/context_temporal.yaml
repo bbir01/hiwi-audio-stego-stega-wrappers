@@ -1,0 +1,44 @@
+family: temporal
+
+scope:
+  coverage: partial
+  objective: >
+    Identify periodicity, repetition, and non-random temporal structure
+    in audio signals.
+  rationale: >
+    This context focuses on stable scalar temporal metrics suitable for
+    high-level forensic screening. It does not aim to exhaustively cover
+    all temporal-domain measurements.
+
+references:
+  - authors: "A. V. Oppenheim & A. S. Willsky"
+    title: "Signals and Systems"
+    year: 2010
+    note: "Foundational reference for temporal analysis and autocorrelation."
+
+  - authors: "L. R. Rabiner & R. W. Schafer"
+    title: "Digital Processing of Speech Signals"
+    year: 1978
+    note: "Classic reference on temporal structure and periodicity in signals."
+
+methods:
+  autocorrelation:
+    metrics:
+      autocorr_max:
+        reference: { status: A, typical_range: [0.0, 1.0] }
+        notes: ["Normalized maximum autocorrelation excluding zero lag."]
+      first_peak_lag:
+        reference: { status: B, typical_range: [1, 5000] }
+        notes: ["Lag of first significant autocorrelation peak."]
+      num_peaks:
+        reference: { status: B, typical_range: [0, 50] }
+        notes: ["Number of detected autocorrelation peaks."]
+      periodicity_score:
+        reference: { status: A, typical_range: [0.0, 1.0] }
+        notes: ["Proxy for temporal periodicity strength."]
+
+  envelope:
+    metrics:
+      envelope_std:
+        reference: { status: B, typical_range: [0.0, 1.0] }
+        notes: ["Variability of the amplitude envelope."]

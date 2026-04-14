@@ -1,0 +1,13 @@
+diff --git a/io/SAT_protocols/07_steganography_nodiff.yaml b/io/SAT_protocols/07_steganography_nodiff.yaml
+index 01399e4..89b330e 100644
+--- a/io/SAT_protocols/07_steganography_nodiff.yaml
++++ b/io/SAT_protocols/07_steganography_nodiff.yaml
+@@ -1,7 +1,7 @@
+ version: "1.0"
+ 
+ channels:
+-  analyze: ["left", "right", "difference"]
++  analyze: ["left", "right"]
+ 
+ 
+ preprocessing:
