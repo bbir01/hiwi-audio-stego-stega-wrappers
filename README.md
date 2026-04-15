@@ -5,9 +5,11 @@
 
 ### project structure
 - `./taf-wrapper`: dockerization for 'The-A-Files'
-    - TODO
+    - `./taf-wrapper/entrypoint.py`: parameters, delegates stego library to `./taf-wrapper/TAF`
+    - `./taf-wrapper/Dockerfile`/`./taf-wrapper/requirements.txt`: depencendies
 - `./sat-wrapper`: dockerization for 'small-audio-toolkit'
-    - TODO
+    - `./sat-wrapper/entrypoint.py`: parameters, delegates stega library to `./sat-wrapper/SAT`
+    - `./sat-wrapper/Dockerfile`/`./sat-wrapper/requirements.txt`: depencendies
 - `./io`: shared docker volume; put any audio cover/stego files in here
     - `./io/dataset/ihmmsec24audio`: original dataset from [here](https://dl.acm.org/doi/abs/10.1145/3658664.3659641)
     - `./io/dataset/<aiff|au|flac|mp3|ogg|wav>`: dataset has been converted to multiple formats using 16000 kHz and 44100 kHz sample rate (see `2_convert_dataset.sh`)
