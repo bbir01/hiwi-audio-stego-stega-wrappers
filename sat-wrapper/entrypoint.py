@@ -54,7 +54,7 @@ for i in trange(len(input_files), desc="files"):
         file = input_files[i]
         runner = AnalysisRunner(config)
 
-        output_dir = output / file.stem
+        output_dir = output / file.name
         output_dir.mkdir(parents=True, exist_ok=True)
         runner.run(file, output_dir)
     except Exception as e:
