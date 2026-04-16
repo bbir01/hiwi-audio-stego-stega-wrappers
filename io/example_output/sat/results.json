@@ -1,0 +1,1072 @@
+{
+  "timestamp": "2026-04-16T01:33:29.970627",
+  "metadata": {
+    "audio_file": "/opt/io/dataset/ihmmsec24audio/ZOOM0022.wav",
+    "audio_info": {
+      "sample_rate": 44100,
+      "channels": 2,
+      "duration": 72.27065759637188,
+      "frames": 3187136,
+      "format": "WAV",
+      "subtype": "PCM_16"
+    },
+    "sample_rate": 44100,
+    "channels": [
+      "left",
+      "right",
+      "difference"
+    ],
+    "preprocessing": {
+      "normalize": {
+        "enabled": true,
+        "method": "rms",
+        "target_level": -20.0
+      }
+    },
+    "config_version": "1.0"
+  },
+  "results": {
+    "temporal": [
+      {
+        "method": "envelope",
+        "measurements": {
+          "left": {
+            "envelope_mean": 0.09552012383937836,
+            "envelope_max": 1.2954671382904053,
+            "envelope_std": 0.10428749024868011,
+            "envelope_length": 3187136
+          },
+          "right": {
+            "envelope_mean": 0.09185082465410233,
+            "envelope_max": 1.4109044075012207,
+            "envelope_std": 0.1075332835316658,
+            "envelope_length": 3187136
+          },
+          "difference": {
+            "envelope_mean": 0.09903270751237869,
+            "envelope_max": 1.1941872835159302,
+            "envelope_std": 0.10095802694559097,
+            "envelope_length": 3187136
+          }
+        },
+        "metrics": {
+          "method": "hilbert"
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "autocorrelation",
+        "measurements": {
+          "left": {
+            "autocorr_max": 0.9994738101959229,
+            "autocorr_mean": -0.06260990351438522,
+            "first_peak_lag": null,
+            "num_peaks": 0,
+            "periodicity_score": 0.9994738101959229
+          },
+          "right": {
+            "autocorr_max": 0.9993700981140137,
+            "autocorr_mean": -0.03570044785737991,
+            "first_peak_lag": null,
+            "num_peaks": 0,
+            "periodicity_score": 0.9993700981140137
+          },
+          "difference": {
+            "autocorr_max": 0.9996941685676575,
+            "autocorr_mean": -0.05792937055230141,
+            "first_peak_lag": null,
+            "num_peaks": 0,
+            "periodicity_score": 0.9996941685676575
+          }
+        },
+        "metrics": {
+          "max_lag": 5000,
+          "normalized": true,
+          "max_samples": 100000
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "pulse_detection",
+        "measurements": {
+          "left": {
+            "num_pulses": 45,
+            "pulse_positions": [
+              217908,
+              220025,
+              222554,
+              224820,
+              247378,
+              249970,
+              253439,
+              255504,
+              287705,
+              720997,
+              723308,
+              884135,
+              1043083,
+              1150234,
+              1152292,
+              1243598,
+              1245648,
+              1316414,
+              1335336,
+              1554377,
+              1557897,
+              1560038,
+              1581884,
+              1584174,
+              1670351,
+              1789853,
+              1792240,
+              1807403,
+              1810799,
+              1812941,
+              1914820,
+              1975343,
+              2367902,
+              2948426,
+              2950441,
+              2952582,
+              2954852,
+              3058599,
+              3061246,
+              3064421,
+              3114677,
+              3116718,
+              3119927,
+              3122749,
+              3124786
+            ],
+            "interval_mean": 66065.40909090909,
+            "interval_std": 122710.59894104098,
+            "regularity_score": 0.0
+          },
+          "right": {
+            "num_pulses": 34,
+            "pulse_positions": [
+              218041,
+              220156,
+              248419,
+              252543,
+              254699,
+              397999,
+              720997,
+              723498,
+              1042847,
+              1150551,
+              1152607,
+              1243520,
+              1334494,
+              1554376,
+              1556598,
+              1581725,
+              1583779,
+              1668462,
+              1789852,
+              1807027,
+              1810294,
+              1812688,
+              1975264,
+              2948425,
+              2950817,
+              2952834,
+              3058979,
+              3061621,
+              3064421,
+              3115046,
+              3117093,
+              3119927,
+              3122562,
+              3124599
+            ],
+            "interval_mean": 88077.51515151515,
+            "interval_std": 179086.78998372273,
+            "regularity_score": 0.0
+          },
+          "difference": {
+            "num_pulses": 19,
+            "pulse_positions": [
+              220422,
+              223277,
+              250018,
+              253412,
+              255505,
+              721254,
+              1213012,
+              1335779,
+              1554726,
+              1558526,
+              1582737,
+              1585294,
+              3059236,
+              3061879,
+              3065051,
+              3116044,
+              3118113,
+              3120750,
+              3123191
+            ],
+            "interval_mean": 161264.94444444444,
+            "interval_std": 351988.6782712813,
+            "regularity_score": 0.0
+          }
+        },
+        "metrics": {
+          "threshold": 0.6,
+          "min_distance": 2000
+        },
+        "anomaly_score": null
+      }
+    ],
+    "spectral": [
+      {
+        "method": "fft_global",
+        "measurements": {
+          "left": {
+            "n_fft": 3187136,
+            "frequency_resolution": 0.013836874234422376,
+            "peak_frequency": 1116.677261340589,
+            "peak_magnitude": 4206.275977855503,
+            "spectral_energy": 25601460097.99749
+          },
+          "right": {
+            "n_fft": 3187136,
+            "frequency_resolution": 0.013836874234422376,
+            "peak_frequency": 1337.2231997630472,
+            "peak_magnitude": 4669.016998249338,
+            "spectral_energy": 26041867293.040592
+          },
+          "difference": {
+            "n_fft": 3187136,
+            "frequency_resolution": 0.013836874234422376,
+            "peak_frequency": 475.14442433582997,
+            "peak_magnitude": 4361.450942378458,
+            "spectral_energy": 24509919816.216427
+          }
+        },
+        "metrics": {
+          "window": "hann",
+          "sample_rate": 44100
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "peak_detection",
+        "measurements": {
+          "left": {
+            "num_peaks": 24802,
+            "peak_frequencies": [
+              0.027673748468844753,
+              0.7610280828932307,
+              1.5497299142553063,
+              2.283084248679692,
+              3.390034187433482,
+              4.1372253960922905,
+              4.9674378501576335,
+              5.852997801160665,
+              6.572515261350628,
+              7.776323319745376,
+              8.744904516154941,
+              9.768833209502198,
+              10.765088154380608,
+              12.093428080885158,
+              12.826782415309543,
+              13.532463001265084,
+              14.55639169461234,
+              15.524972891021907,
+              16.327511596618404,
+              17.088539679511634
+            ],
+            "peak_magnitudes": [
+              63.579463958740234,
+              44.60193634033203,
+              64.07259368896484,
+              50.88223648071289,
+              51.21759796142578,
+              57.32305145263672,
+              85.34285736083984,
+              92.38766479492188,
+              111.1100082397461,
+              97.08275604248047,
+              43.865970611572266,
+              86.3421401977539,
+              83.81886291503906,
+              110.15609741210938,
+              114.58746337890625,
+              120.64749908447266,
+              101.06571197509766,
+              88.03691101074219,
+              92.77619171142578,
+              116.0702896118164
+            ],
+            "dominant_frequency": 0.027673748468844753,
+            "frequency_spread": 6349.991652234383
+          },
+          "right": {
+            "num_peaks": 25042,
+            "peak_frequencies": [
+              0.027673748468844753,
+              0.8025387055964979,
+              1.577403662724151,
+              2.6981904757123636,
+              3.5284029297777058,
+              4.247920389967669,
+              4.939764101688788,
+              5.908345298098355,
+              6.69704712946043,
+              8.080734552902667,
+              9.118500120484345,
+              9.921038826080844,
+              10.931130645193678,
+              11.844364344665554,
+              12.646903050262052,
+              13.532463001265084,
+              14.55639169461234,
+              15.414277897146528,
+              16.147632231570913,
+              17.06086593104279
+            ],
+            "peak_magnitudes": [
+              32.370216369628906,
+              35.33626174926758,
+              34.121612548828125,
+              58.09953308105469,
+              54.14424514770508,
+              76.81553649902344,
+              88.54319763183594,
+              87.10172271728516,
+              116.37276458740234,
+              86.08059692382812,
+              49.3127555847168,
+              79.76423645019531,
+              111.5992431640625,
+              62.983489990234375,
+              111.00019073486328,
+              131.19361877441406,
+              124.09224700927734,
+              63.914859771728516,
+              98.4446029663086,
+              102.29080200195312
+            ],
+            "dominant_frequency": 0.027673748468844753,
+            "frequency_spread": 6348.450352721241
+          },
+          "difference": {
+            "num_peaks": 24881,
+            "peak_frequencies": [
+              0.027673748468844753,
+              0.7333543344243859,
+              1.5497299142553063,
+              2.310757997148537,
+              3.5145660555432836,
+              4.2617572642020916,
+              4.9674378501576335,
+              5.908345298098355,
+              6.69704712946043,
+              7.776323319745376,
+              9.118500120484345,
+              9.921038826080844,
+              10.931130645193678,
+              12.093428080885158,
+              12.826782415309543,
+              13.532463001265084,
+              14.55639169461234,
+              15.66334163336613,
+              16.35518534508725,
+              17.06086593104279
+            ],
+            "peak_magnitudes": [
+              50.11229705810547,
+              40.13063049316406,
+              53.35677719116211,
+              53.791255950927734,
+              78.79358673095703,
+              142.4075927734375,
+              167.25230407714844,
+              191.12353515625,
+              272.5403137207031,
+              227.8527374267578,
+              150.18421936035156,
+              179.0610809326172,
+              237.10044860839844,
+              242.00369262695312,
+              288.5182189941406,
+              320.00909423828125,
+              284.7181701660156,
+              226.1547393798828,
+              57.41242218017578,
+              258.79815673828125
+            ],
+            "dominant_frequency": 0.027673748468844753,
+            "frequency_spread": 6357.385795356392
+          }
+        },
+        "metrics": {
+          "prominence": 0.05,
+          "distance": 50
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "harmonic_analysis",
+        "measurements": {
+          "left": {
+            "fundamental_frequency": 474.79850247996944,
+            "harmonics_detected": 10,
+            "harmonic_numbers": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "harmonic_ratios": [
+              1.0,
+              0.5982744097709656,
+              0.6164237856864929,
+              0.38173168897628784,
+              0.29415908455848694,
+              0.24003857374191284,
+              0.14571285247802734,
+              0.0927424281835556,
+              0.06457456201314926,
+              0.03988224267959595
+            ],
+            "harmonicity_score": 1.0
+          },
+          "right": {
+            "fundamental_frequency": 1337.2231997630472,
+            "harmonics_detected": 10,
+            "harmonic_numbers": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "harmonic_ratios": [
+              1.0,
+              0.10221794247627258,
+              0.05273473635315895,
+              0.02879258431494236,
+              0.017735302448272705,
+              0.00611887127161026,
+              0.004713582340627909,
+              0.00342552294023335,
+              0.0017455440247431397,
+              0.0012511445675045252
+            ],
+            "harmonicity_score": 1.0
+          },
+          "difference": {
+            "fundamental_frequency": 478.9357278760617,
+            "harmonics_detected": 10,
+            "harmonic_numbers": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "harmonic_ratios": [
+              1.0,
+              0.38212186098098755,
+              0.48613953590393066,
+              0.48022881150245667,
+              0.1423797756433487,
+              0.1563606709241867,
+              0.0768691673874855,
+              0.049267757683992386,
+              0.0573013536632061,
+              0.014016491360962391
+            ],
+            "harmonicity_score": 1.0
+          }
+        },
+        "metrics": {
+          "fundamental_range": [
+            20,
+            2000
+          ],
+          "max_harmonics": 10
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "spectral_centroid",
+        "measurements": {
+          "left": {
+            "spectral_centroid": 2367.482316935253,
+            "normalized_centroid": 0.1073688125594219
+          },
+          "right": {
+            "spectral_centroid": 2435.3276511032254,
+            "normalized_centroid": 0.1104456984627313
+          },
+          "difference": {
+            "spectral_centroid": 2641.2129109663692,
+            "normalized_centroid": 0.11978289845652468
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "spectral_bandwidth",
+        "measurements": {
+          "left": {
+            "spectral_bandwidth": 695.4836612190703,
+            "spectral_centroid_Hz": 1319.0758748221842
+          },
+          "right": {
+            "spectral_bandwidth": 706.1168347327314,
+            "spectral_centroid_Hz": 1376.2099502228161
+          },
+          "difference": {
+            "spectral_bandwidth": 767.2702901219513,
+            "spectral_centroid_Hz": 1292.2628511849966
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "spectral_flatness",
+        "measurements": {
+          "left": {
+            "spectral_flatness": 0.12230189889669418,
+            "tonality": 0.8776981234550476
+          },
+          "right": {
+            "spectral_flatness": 0.1205316111445427,
+            "tonality": 0.8794683814048767
+          },
+          "difference": {
+            "spectral_flatness": 0.1689746081829071,
+            "tonality": 0.8310253620147705
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      }
+    ],
+    "time_frequency": [
+      {
+        "method": "stft",
+        "measurements": {
+          "left": {
+            "num_time_frames": 12451,
+            "num_freq_bins": 1025,
+            "frequency_resolution": 21.533203125,
+            "time_resolution": 0.00580498866213152,
+            "mean_magnitude": 0.00032899982761591673,
+            "max_magnitude": 0.211298406124115,
+            "dominant_freq_mean": 866.6098214375352,
+            "dominant_freq_std": 456.39570051523077,
+            "spectral_flux_mean": 0.009064012207090855,
+            "spectral_flux_max": 0.06778258085250854,
+            "temporal_stability": 0.06864273548126221
+          },
+          "right": {
+            "num_time_frames": 12451,
+            "num_freq_bins": 1025,
+            "frequency_resolution": 21.533203125,
+            "time_resolution": 0.00580498866213152,
+            "mean_magnitude": 0.00031879631569609046,
+            "max_magnitude": 0.24600575864315033,
+            "dominant_freq_mean": 959.8869325568729,
+            "dominant_freq_std": 500.11078815553236,
+            "spectral_flux_mean": 0.008558766916394234,
+            "spectral_flux_max": 0.06837187707424164,
+            "temporal_stability": 0.010010719299316406
+          },
+          "difference": {
+            "num_time_frames": 12451,
+            "num_freq_bins": 1025,
+            "frequency_resolution": 21.533203125,
+            "time_resolution": 0.00580498866213152,
+            "mean_magnitude": 0.0003445112961344421,
+            "max_magnitude": 0.18638566136360168,
+            "dominant_freq_mean": 884.6132464259899,
+            "dominant_freq_std": 505.709373645395,
+            "spectral_flux_mean": 0.009520253166556358,
+            "spectral_flux_max": 0.05639064311981201,
+            "temporal_stability": 0.09291797876358032
+          }
+        },
+        "metrics": {
+          "window_size": 2048,
+          "hop_length": 256,
+          "window_type": "hann"
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "band_stability",
+        "measurements": {
+          "left": {
+            "20-80Hz": {
+              "mean_energy": 0.0007827132358215749,
+              "stability_score": 0.04824256896972656,
+              "variation_coefficient": 0.9517574310302734
+            },
+            "80-200Hz": {
+              "mean_energy": 0.0006457471754401922,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.8458341360092163
+            },
+            "200-800Hz": {
+              "mean_energy": 0.06783303618431091,
+              "stability_score": 0.27115535736083984,
+              "variation_coefficient": 0.7288446426391602
+            },
+            "800-3000Hz": {
+              "mean_energy": 0.22077684104442596,
+              "stability_score": 0.09911328554153442,
+              "variation_coefficient": 0.9008867144584656
+            },
+            "3000-8000Hz": {
+              "mean_energy": 0.039973530918359756,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.9163860082626343
+            },
+            "8000-16000Hz": {
+              "mean_energy": 0.005834510084241629,
+              "stability_score": 0.0,
+              "variation_coefficient": 3.211982488632202
+            }
+          },
+          "right": {
+            "20-80Hz": {
+              "mean_energy": 0.0006743362755514681,
+              "stability_score": 0.020444869995117188,
+              "variation_coefficient": 0.9795551300048828
+            },
+            "80-200Hz": {
+              "mean_energy": 0.000625042652245611,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.867858648300171
+            },
+            "200-800Hz": {
+              "mean_energy": 0.06177525967359543,
+              "stability_score": 0.20198434591293335,
+              "variation_coefficient": 0.7980156540870667
+            },
+            "800-3000Hz": {
+              "mean_energy": 0.21396909654140472,
+              "stability_score": 0.06587046384811401,
+              "variation_coefficient": 0.934129536151886
+            },
+            "3000-8000Hz": {
+              "mean_energy": 0.042970553040504456,
+              "stability_score": 0.0,
+              "variation_coefficient": 2.0130414962768555
+            },
+            "8000-16000Hz": {
+              "mean_energy": 0.005561992060393095,
+              "stability_score": 0.0,
+              "variation_coefficient": 3.3693623542785645
+            }
+          },
+          "difference": {
+            "20-80Hz": {
+              "mean_energy": 0.0016113246092572808,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.0075269937515259
+            },
+            "80-200Hz": {
+              "mean_energy": 0.0005922892014496028,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.4639983177185059
+            },
+            "200-800Hz": {
+              "mean_energy": 0.07637381553649902,
+              "stability_score": 0.18288546800613403,
+              "variation_coefficient": 0.817114531993866
+            },
+            "800-3000Hz": {
+              "mean_energy": 0.22318251430988312,
+              "stability_score": 0.14041417837142944,
+              "variation_coefficient": 0.8595858216285706
+            },
+            "3000-8000Hz": {
+              "mean_energy": 0.040466226637363434,
+              "stability_score": 0.0,
+              "variation_coefficient": 1.9032483100891113
+            },
+            "8000-16000Hz": {
+              "mean_energy": 0.00830904208123684,
+              "stability_score": 0.0,
+              "variation_coefficient": 3.391852378845215
+            }
+          }
+        },
+        "metrics": {
+          "num_bands": 6,
+          "bands": [
+            [
+              20,
+              80
+            ],
+            [
+              80,
+              200
+            ],
+            [
+              200,
+              800
+            ],
+            [
+              800,
+              3000
+            ],
+            [
+              3000,
+              8000
+            ],
+            [
+              8000,
+              16000
+            ]
+          ]
+        },
+        "anomaly_score": null
+      }
+    ],
+    "modulation": [
+      {
+        "method": "am_detection",
+        "measurements": {
+          "left": {
+            "modulation_detected": true,
+            "num_modulation_frequencies": 1,
+            "modulation_frequencies": [
+              1.4528717946143495
+            ],
+            "modulation_magnitudes": [
+              31932.822265625
+            ],
+            "dominant_modulation_freq": 1.4528717946143495,
+            "modulation_depth": 13.562232971191406,
+            "modulation_index": 1.0917855501174927,
+            "envelope_mean": 0.09552012383937836,
+            "envelope_std": 0.10428749024868011
+          },
+          "right": {
+            "modulation_detected": true,
+            "num_modulation_frequencies": 1,
+            "modulation_frequencies": [
+              1.4528717946143495
+            ],
+            "modulation_magnitudes": [
+              33265.578125
+            ],
+            "dominant_modulation_freq": 1.4528717946143495,
+            "modulation_depth": 15.360820770263672,
+            "modulation_index": 1.1707383394241333,
+            "envelope_mean": 0.09185082465410233,
+            "envelope_std": 0.1075332835316658
+          },
+          "difference": {
+            "modulation_detected": false,
+            "num_modulation_frequencies": 0,
+            "modulation_frequencies": [],
+            "modulation_magnitudes": [],
+            "dominant_modulation_freq": 0.0,
+            "modulation_depth": 12.058469772338867,
+            "modulation_index": 1.0194412469863892,
+            "envelope_mean": 0.09903270751237869,
+            "envelope_std": 0.10095802694559097
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "fm_detection",
+        "measurements": {
+          "left": {
+            "fm_detected": "True",
+            "carrier_frequency_mean": 963.4781494140625,
+            "frequency_deviation": 1124.4837646484375,
+            "frequency_range": 44305.75,
+            "frequency_std": 1124.4837646484375,
+            "num_fm_components": 0,
+            "fm_modulation_frequencies": [],
+            "modulation_index_fm": 1.1671087741851807
+          },
+          "right": {
+            "fm_detected": "True",
+            "carrier_frequency_mean": 1038.6171875,
+            "frequency_deviation": 1141.6466064453125,
+            "frequency_range": 44305.75,
+            "frequency_std": 1141.6466064453125,
+            "num_fm_components": 0,
+            "fm_modulation_frequencies": [],
+            "modulation_index_fm": 1.0991986989974976
+          },
+          "difference": {
+            "fm_detected": "True",
+            "carrier_frequency_mean": 1017.3143310546875,
+            "frequency_deviation": 1212.0303955078125,
+            "frequency_range": 44305.75,
+            "frequency_std": 1212.0303955078125,
+            "num_fm_components": 0,
+            "fm_modulation_frequencies": [],
+            "modulation_index_fm": 1.1914020776748657
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "phase_analysis",
+        "measurements": {
+          "left": {
+            "phase_mean": 0.07111171633005142,
+            "phase_std": 1.7883315086364746,
+            "phase_range": 6.283181190490723,
+            "unwrapped_phase_total": 437505.53125,
+            "phase_coherence": 0.0,
+            "num_phase_jumps": 82830,
+            "phase_jump_rate": 1146.1082928372057
+          },
+          "right": {
+            "phase_mean": 0.0616765134036541,
+            "phase_std": 1.782049536705017,
+            "phase_range": 6.2831830978393555,
+            "unwrapped_phase_total": 471625.28125,
+            "phase_coherence": 0.03370869159698486,
+            "num_phase_jumps": 87215,
+            "phase_jump_rate": 1206.7829863551476
+          },
+          "difference": {
+            "phase_mean": -0.01907315105199814,
+            "phase_std": 1.8098218441009521,
+            "phase_range": 6.28317928314209,
+            "unwrapped_phase_total": 461952.15625,
+            "phase_coherence": 0.0,
+            "num_phase_jumps": 88094,
+            "phase_jump_rate": 1218.945598807205
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      }
+    ],
+    "information": [
+      {
+        "method": "shannon_entropy",
+        "measurements": {
+          "left": {
+            "shannon_entropy": 5.627329915964225,
+            "max_entropy": 8.0,
+            "normalized_entropy": 0.7034162394955281,
+            "num_bins": 256
+          },
+          "right": {
+            "shannon_entropy": 5.296218148981167,
+            "max_entropy": 8.0,
+            "normalized_entropy": 0.6620272686226458,
+            "num_bins": 256
+          },
+          "difference": {
+            "shannon_entropy": 5.366459195362727,
+            "max_entropy": 8.0,
+            "normalized_entropy": 0.6708073994203408,
+            "num_bins": 256
+          }
+        },
+        "metrics": {
+          "num_bins": 256
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "local_entropy",
+        "measurements": {
+          "left": {
+            "mean_entropy": 5.555149145361407,
+            "std_entropy": 0.29447351955519624,
+            "min_entropy": 2.9468317956306573,
+            "max_entropy": 5.877912761304438,
+            "num_windows": 387,
+            "entropy_variation": 0.05300911133876271
+          },
+          "right": {
+            "mean_entropy": 5.533687502808155,
+            "std_entropy": 0.2994024852567655,
+            "min_entropy": 3.1351664464143343,
+            "max_entropy": 5.897166871709613,
+            "num_windows": 387,
+            "entropy_variation": 0.054105419776490554
+          },
+          "difference": {
+            "mean_entropy": 5.536071781781317,
+            "std_entropy": 0.2482250122628389,
+            "min_entropy": 3.9767877167506995,
+            "max_entropy": 5.938483016698186,
+            "num_windows": 387,
+            "entropy_variation": 0.044837751756622794
+          }
+        },
+        "metrics": {
+          "window_size": 2048,
+          "hop_length": 512,
+          "num_bins": 64
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "compression_ratio",
+        "measurements": {
+          "left": {
+            "original_size": 200000,
+            "compressed_size": 85822,
+            "compression_ratio": 2.330404791312251,
+            "samples_analyzed": 100000
+          },
+          "right": {
+            "original_size": 200000,
+            "compressed_size": 89073,
+            "compression_ratio": 2.2453493202204933,
+            "samples_analyzed": 100000
+          },
+          "difference": {
+            "original_size": 200000,
+            "compressed_size": 106359,
+            "compression_ratio": 1.8804238475352344,
+            "samples_analyzed": 100000
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      }
+    ],
+    "inter_channel": [
+      {
+        "method": "lr_difference",
+        "measurements": {
+          "lr_difference": {
+            "left_energy": 31871.3515625,
+            "right_energy": 31871.35546875,
+            "difference_energy": 18773.806640625,
+            "energy_ratio": 0.29452478885650635,
+            "difference_rms": 0.07674955576658249,
+            "difference_peak_freq": 478.9357278760617,
+            "difference_peak_magnitude": 5635.37548828125,
+            "contains_unique_info": "True"
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "cross_correlation",
+        "measurements": {
+          "left_vs_right": {
+            "max_correlation": 1.0035732984542847,
+            "peak_lag": 35,
+            "peak_value": 1.0035732984542847,
+            "mean_correlation": 0.13389064371585846,
+            "correlation_at_zero": 1.0
+          },
+          "left_vs_difference": {
+            "max_correlation": 1.0,
+            "peak_lag": 0,
+            "peak_value": 1.0,
+            "mean_correlation": 0.1953490972518921,
+            "correlation_at_zero": 1.0
+          },
+          "right_vs_difference": {
+            "max_correlation": 1.0,
+            "peak_lag": 0,
+            "peak_value": 1.0,
+            "mean_correlation": 0.23595917224884033,
+            "correlation_at_zero": 1.0
+          }
+        },
+        "metrics": {
+          "max_lag": 2000,
+          "max_samples": 50000
+        },
+        "anomaly_score": null
+      },
+      {
+        "method": "phase_difference",
+        "measurements": {
+          "left_vs_right": {
+            "phase_diff_mean": -0.1397402137517929,
+            "phase_diff_std": 1.3035732507705688,
+            "phase_diff_range": 6.283184051513672,
+            "phase_coherence": 0.45002028346061707,
+            "in_phase": "True",
+            "out_of_phase": "False"
+          },
+          "left_vs_difference": {
+            "phase_diff_mean": 0.1550741046667099,
+            "phase_diff_std": 1.0998989343643188,
+            "phase_diff_range": 6.283176422119141,
+            "phase_coherence": 0.5817201137542725,
+            "in_phase": "True",
+            "out_of_phase": "False"
+          },
+          "right_vs_difference": {
+            "phase_diff_mean": 0.29481443762779236,
+            "phase_diff_std": 2.01047420501709,
+            "phase_diff_range": 6.28318452835083,
+            "phase_coherence": 0.23709839582443237,
+            "in_phase": "True",
+            "out_of_phase": "False"
+          }
+        },
+        "metrics": null,
+        "anomaly_score": null
+      },
+      {
+        "method": "time_delay",
+        "measurements": {
+          "left_vs_right": {
+            "delay_samples": 35,
+            "delay_ms": 0.7936507936507936,
+            "correlation_at_delay": -0.47061648964881897,
+            "is_synchronized": "False"
+          },
+          "left_vs_difference": {
+            "delay_samples": 0,
+            "delay_ms": 0.0,
+            "correlation_at_delay": 1.4703774452209473,
+            "is_synchronized": "True"
+          },
+          "right_vs_difference": {
+            "delay_samples": 0,
+            "delay_ms": 0.0,
+            "correlation_at_delay": -1.2970829010009766,
+            "is_synchronized": "True"
+          }
+        },
+        "metrics": {
+          "max_delay": 100,
+          "max_samples": 50000
+        },
+        "anomaly_score": null
+      }
+    ]
+  }
+}
